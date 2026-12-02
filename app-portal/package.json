@@ -1,0 +1,26 @@
+{
+  "name": "oeste-cargas-portal-mobile",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Portal Frota mobile da Oeste Cargas — lançamento de abastecimento, despesa e ocorrência (offline-first). Paidegua Sistema.",
+  "scripts": {
+    "android:gerar": "npx cap add android && npx capacitor-assets generate --android && npx cap sync android",
+    "android:sync": "npx cap sync android",
+    "android:abrir": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor-mlkit/barcode-scanning": "^6.2.0",
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/app": "^6.0.2",
+    "@capacitor/camera": "^6.1.2",
+    "@capacitor/core": "^6.2.0",
+    "@capacitor/device": "^6.0.2",
+    "@capacitor/geolocation": "^6.1.0",
+    "@capacitor/haptics": "^6.0.2",
+    "@capacitor/network": "^6.0.3"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^6.2.0"
+  }
+}
