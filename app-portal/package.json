@@ -1,6 +1,6 @@
 {
   "name": "oeste-cargas-portal-mobile",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "private": true,
   "description": "Portal Frota mobile da Oeste Cargas — lançamento de abastecimento, despesa e ocorrência (offline-first). Paidegua Sistema.",
   "scripts": {
